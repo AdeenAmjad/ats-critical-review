@@ -14,8 +14,8 @@ authors:
     given-names: Mehmood
   - family-names: He
     given-names: Yulin
-  - family-names: Salman
-    given-names: Ali
+  - family-names: Ali
+    given-names: Salman
 date-released: 2026-12-02
 repository-code: "https://github.com/AdeenAmjad/ats-critical-review"
 preferred-citation:
@@ -32,8 +32,8 @@ preferred-citation:
       given-names: Mehmood
     - family-names: He
       given-names: Yulin
-    - family-names: Salman
-      given-names: Ali
+    - family-names: Ali
+      given-names: Salman
   journal: "Natural Language Processing Journal"
   year: 2026
   notes: "Under review"
