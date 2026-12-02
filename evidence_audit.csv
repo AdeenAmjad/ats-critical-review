@@ -1,0 +1,14 @@
+id,study,bibkey,year,language,resource_level,family,R1,R2,RL,rouge_numeric,rouge_scale,semantic_metric,faithfulness_metric,human_eval,note
+1,Timalsina et al.,timalsina2022nepali,2022,Nepali,Low,RNN/LSTM,1,1,1,1,0-100,0,0,0,ROUGE-1/2/L 15.74/3.29/15.21
+2,Goutom et al.,goutom2024assamese,2024,Assamese,Low,Transformer,0,0,0,0,n/a,0,0,0,Training loss and model accuracy
+3,Kale et al.,kale2023marathi,2023,Marathi,Low,ML/DL,0,0,0,0,n/a,0,0,0,Precision/accuracy-type measures only
+4,Faheem et al.,faheem2024urdumasd,2024,Urdu,Medium-Low,PLM,0,0,0,0,n/a,0,0,0,Dataset paper; values not extracted
+5,Munaf et al.,munaf2023low,2024,Urdu,Medium-Low,PLM,1,0,0,1,0-100,1,0,0,ROUGE-1 46.35 and BERTScore 77 (corrected)
+6,Lal et al.,lal2023hindi,2023,Hindi,Medium,Seq2seq/TL,0,0,0,0,n/a,1,0,0,ROUGE named; ICE-H embedding-based metric
+7,Linhares Pontes et al.,pontes2018compressive,2018,EN/FR/PT/ES,Medium-High,Compressive,1,1,0,1,0-1,0,0,0,ROUGE-1/2/SU4 on 0-1 scale
+8,Gesnouin et al.,gesnouin2024llamandement,2024,French,Medium-High,LLM,0,0,0,0,n/a,0,0,0,Domain-specific evaluation
+9,Wazery et al.,wazery2022arabic,2022,Arabic,Medium-High,RNN/LSTM,0,0,1,0,n/a,0,0,0,ROUGE-L only; values not extracted
+10,Bani-Almarjeh and Kurdy,banialmarjeh2023arabic,2023,Arabic,Medium-High,PLM,0,0,1,0,n/a,0,0,1,ROUGE-L and manual evaluation
+11,Hajek and Horak,hajek2024czegpt,2024,Czech,Medium-High,PLM,1,1,1,1,0-100,0,0,0,ROUGE_RAW-1/2/L
+12,Maylawati et al.,maylawati2024indonesian,2024,Indonesian,Medium,ML/DL,0,0,0,0,n/a,0,0,0,ROUGE named plus readability indices
+13,Yadav et al.,yadav2024graph,2024,English,High,Graph,0,0,0,0,n/a,0,0,0,Relative improvements over PageRank only (corrected)
