@@ -3,7 +3,7 @@
 Reads data/evidence_audit.csv and prints the summary statistics reported in
 the evidence-quality audit section (table and figure) of the manuscript.
 
-Usage:  python scripts/audit_analysis.py data/evidence_audit.csv
+Usage:  python audit_analysis.py evidence_audit.csv
 """
 import csv
 import sys
@@ -62,4 +62,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "data/evidence_audit.csv")
+    main(sys.argv[1] if len(sys.argv) > 1 else "evidence_audit.csv")

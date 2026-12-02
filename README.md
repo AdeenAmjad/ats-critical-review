@@ -2,7 +2,7 @@
 
 This repository holds the supporting material for:
 
-> M. Azhar, A. Amjad, M. Arman, S. U. Khan, M. Nawaz, Y. He.
+> M. Azhar, A. Amjad, S. U. Khan, M. Nawaz, Y. He, A. Salman.
 > *Beyond English, Beyond ROUGE: A Critical Review of Trustworthy Automatic Text Summarization for Low-Resource and Multilingual Languages.*
 > Submitted to the *Natural Language Processing Journal* (Elsevier), 2026.
 
@@ -12,11 +12,11 @@ It lets readers and reviewers check every claim in the review against its source
 
 | Path | What it is |
 |---|---|
-| `data/evidence_base.csv` | All 194 works cited in the review, one row each: category, year, title, authors, venue, DOI or URL, a Google Scholar title search, and the paper sections that cite it. |
-| `data/evidence_audit.csv` | Evidence-quality coding of the 13 primary studies whose reported results were checked against the original papers (Section 5.3.5 and Appendix A). |
-| `scripts/audit_analysis.py` | Reproduces every number in the audit table and figure (Table 12, Fig. 4). |
-| `scripts/prisma_pipeline.py` | Optional tool for merging, de-duplicating and counting database exports, for anyone who re-runs the search. |
-| `search/search_log.md` | Exact queries, filters and record counts from re-running the database search on 30 November 2026. |
+| `evidence_base.csv` | All 194 works cited in the review, one row each: category, year, title, authors, venue, DOI or URL, a Google Scholar title search, and the paper sections that cite it. |
+| `evidence_audit.csv` | Evidence-quality coding of the 13 primary studies whose reported results were checked against the original papers (Section 5.3.5 and Appendix A). |
+| `audit_analysis.py` | Reproduces every number in the audit table and figure (Table 12, Fig. 4). |
+| `prisma_pipeline.py` | Optional tool for merging, de-duplicating and counting database exports, for anyone who re-runs the search. |
+| `search_log.md` | Exact queries, filters and record counts from re-running the database search on 30 November 2026. |
 
 ## Evidence base at a glance
 
@@ -37,7 +37,7 @@ Of these, 54 were published in 2025–2026, including 25 research works from 202
 ## Reproduce the audit statistics
 
 ```bash
-python scripts/audit_analysis.py data/evidence_audit.csv
+python audit_analysis.py evidence_audit.csv
 ```
 
 It needs Python 3.8 or later and only the standard library.
@@ -57,8 +57,10 @@ It needs Python 3.8 or later and only the standard library.
 
 ## Licence
 
-The data in `data/` and `search/` are released under CC BY 4.0. The code in `scripts/` is released under the MIT licence (see `LICENSE`).
+The data files (`*.csv`, `search_log.md`) are released under CC BY 4.0. The code files (`*.py`) are released under the MIT licence (see `LICENSE`).
 
 ## How to cite
 
 See `CITATION.cff`. A DOI will be added once the repository is archived on Zenodo.
+
+Repository: https://github.com/AdeenAmjad/ats-critical-review

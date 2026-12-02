@@ -8,15 +8,16 @@ authors:
     given-names: Muhammad
   - family-names: Amjad
     given-names: Adeen
-  - family-names: Arman
-    given-names: Muhammad
   - family-names: Khan
     given-names: Sajid Ullah
   - family-names: Nawaz
     given-names: Mehmood
   - family-names: He
     given-names: Yulin
-date-released: 2026-11-30
+  - family-names: Salman
+    given-names: Ali
+date-released: 2026-12-02
+repository-code: "https://github.com/AdeenAmjad/ats-critical-review"
 preferred-citation:
   type: article
   title: "Beyond English, Beyond ROUGE: A Critical Review of Trustworthy Automatic Text Summarization for Low-Resource and Multilingual Languages"
@@ -25,14 +26,14 @@ preferred-citation:
       given-names: Muhammad
     - family-names: Amjad
       given-names: Adeen
-    - family-names: Arman
-      given-names: Muhammad
     - family-names: Khan
       given-names: Sajid Ullah
     - family-names: Nawaz
       given-names: Mehmood
     - family-names: He
       given-names: Yulin
+    - family-names: Salman
+      given-names: Ali
   journal: "Natural Language Processing Journal"
   year: 2026
   notes: "Under review"
