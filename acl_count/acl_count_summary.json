@@ -1,0 +1,19 @@
+{
+  "date_utc": "2026-12-02 17:26",
+  "source": "https://aclanthology.org/anthology+abstracts.bib.gz",
+  "query_phrases": [
+    "text summarization",
+    "automatic summarization",
+    "extractive summarization",
+    "abstractive summarization"
+  ],
+  "fields_searched": "title + abstract (exact phrase, case-insensitive)",
+  "years": "2000-2025",
+  "paper_records_in_anthology": 136591,
+  "paper_records_in_years": 108250,
+  "records_in_years_with_abstract": 71771,
+  "MATCHES_title_or_abstract": 1139,
+  "matches_in_title": 569,
+  "extra_matches_british_spelling_only (not counted)": 60,
+  "python": "3.13.18"
+}

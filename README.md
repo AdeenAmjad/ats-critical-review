@@ -16,7 +16,8 @@ It lets readers and reviewers check every claim in the review against its source
 | `evidence_audit.csv` | Evidence-quality coding of the 23 primary studies whose reported results were checked against the full text of the original papers (Section 5.3.5 and Appendix A). |
 | `audit_analysis.py` | Reproduces every number in the audit table and figure (Table 12, Fig. 4). |
 | `prisma_pipeline.py` | Optional tool for merging, de-duplicating and counting database exports, for anyone who re-runs the search. |
-| `search_log.md` | Exact queries, filters and record counts from re-running the database search on 30 November 2026. |
+| `search_log.md` | Exact queries, filters and record counts from re-running the database search (30 November and 2 December 2026). |
+| `acl_count/` | Script that counts ACL Anthology records for the query from the official metadata export, with its results (summary, matches by year, list of the 1,139 matching papers). |
 | `tokenizer_study/tokenizer_experiment.py` | The tokenizer study (Section 6.3): downloads FLORES-200, tokenizes 20 languages with 9 tokenizers, and runs the ROUGE identity test. Runs in Google Colab. |
 | `tokenizer_study/fertility_results.csv` | One row per language and tokenizer (180 rows): tokens per sentence, parity, fertility, characters per token, unknown-token rate, sentences in 4,096 tokens. |
 | `tokenizer_study/parity_table.csv` | Parity relative to English, languages by tokenizers (source of Table 15). |
