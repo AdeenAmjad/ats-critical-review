@@ -12,11 +12,17 @@ It lets readers and reviewers check every claim in the review against its source
 
 | Path | What it is |
 |---|---|
-| `evidence_base.csv` | All 194 works cited in the review, one row each: category, year, title, authors, venue, DOI or URL, a Google Scholar title search, and the paper sections that cite it. |
-| `evidence_audit.csv` | Evidence-quality coding of the 13 primary studies whose reported results were checked against the original papers (Section 5.3.5 and Appendix A). |
+| `evidence_base.csv` | All 204 works cited in the review, one row each: category, year, title, authors, venue, DOI or URL, a Google Scholar title search, and the paper sections that cite it. |
+| `evidence_audit.csv` | Evidence-quality coding of the 23 primary studies whose reported results were checked against the full text of the original papers (Section 5.3.5 and Appendix A). |
 | `audit_analysis.py` | Reproduces every number in the audit table and figure (Table 12, Fig. 4). |
 | `prisma_pipeline.py` | Optional tool for merging, de-duplicating and counting database exports, for anyone who re-runs the search. |
 | `search_log.md` | Exact queries, filters and record counts from re-running the database search on 30 November 2026. |
+| `tokenizer_study/tokenizer_experiment.py` | The tokenizer study (Section 6.3): downloads FLORES-200, tokenizes 20 languages with 9 tokenizers, and runs the ROUGE identity test. Runs in Google Colab. |
+| `tokenizer_study/fertility_results.csv` | One row per language and tokenizer (180 rows): tokens per sentence, parity, fertility, characters per token, unknown-token rate, sentences in 4,096 tokens. |
+| `tokenizer_study/parity_table.csv` | Parity relative to English, languages by tokenizers (source of Table 15). |
+| `tokenizer_study/rouge_identity_test.csv` | Each sentence scored against itself with default `rouge-score` and with a Unicode-aware tokenizer (source of Table 16). |
+| `tokenizer_study/run_info.json` | Run date, FLORES-200 source and split, library versions and tokenizer IDs. |
+| `tokenizer_study/parity_heatmap.png` | Quick-look heatmap of the parity table produced by the script. |
 
 ## Evidence base at a glance
 
@@ -24,13 +30,13 @@ It lets readers and reviewers check every claim in the review against its source
 |---|---:|
 | Primary summarization studies | 57 |
 | Evaluation and faithfulness | 31 |
-| Datasets and benchmarks | 27 |
+| Datasets and benchmarks | 32 |
 | Surveys and reviews | 26 |
-| Model architectures and background | 17 |
+| Model architectures and background | 21 |
 | Explainability | 17 |
 | Tokenization and scripts | 14 |
-| Context, policy and guidelines | 5 |
-| **Total** | **194** |
+| Context, policy and guidelines | 6 |
+| **Total** | **204** |
 
 Of these, 54 were published in 2025–2026, including 25 research works from 2026 (listed in Appendix B of the paper).
 
@@ -41,6 +47,16 @@ python audit_analysis.py evidence_audit.csv
 ```
 
 It needs Python 3.8 or later and only the standard library.
+
+## Reproduce the tokenizer study
+
+Open `tokenizer_study/tokenizer_experiment.py` in Google Colab (or any machine with internet access) and run it. It installs its own dependencies:
+
+```bash
+python tokenizer_study/tokenizer_experiment.py
+```
+
+It downloads FLORES-200 from its original source (https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz) and writes the result files listed above into `tokenizer_results.zip`. The published results were produced on 2 December 2026 with the versions recorded in `run_info.json`. IndicBART expects Devanagari-transliterated input, so its values are kept in the CSV but are not compared in the paper.
 
 ## Columns of `evidence_base.csv`
 
@@ -57,7 +73,7 @@ It needs Python 3.8 or later and only the standard library.
 
 ## Licence
 
-The data files (`*.csv`, `search_log.md`) are released under CC BY 4.0. The code files (`*.py`) are released under the MIT licence (see `LICENSE`).
+The data files (`*.csv`, `*.json`, `*.png`, `search_log.md`) are released under CC BY 4.0. The code files (`*.py`) are released under the MIT licence (see `LICENSE`).
 
 ## How to cite
 

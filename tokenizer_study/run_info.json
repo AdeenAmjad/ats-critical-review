@@ -1,0 +1,51 @@
+{
+  "date_utc": "2026-12-02 16:39",
+  "flores_url": "https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz",
+  "split": "devtest",
+  "sentences": 1012,
+  "versions": {
+    "python": "3.13.18",
+    "transformers": "5.22.1",
+    "tiktoken": "0.14.0",
+    "sentencepiece": "0.2.2",
+    "pandas": "2.2.3"
+  },
+  "tokenizers": {
+    "GPT-4 (cl100k_base)": [
+      "tiktoken",
+      "cl100k_base"
+    ],
+    "GPT-4o (o200k_base)": [
+      "tiktoken",
+      "o200k_base"
+    ],
+    "mT5": [
+      "hf",
+      "google/mt5-base"
+    ],
+    "mBART-50": [
+      "hf",
+      "facebook/mbart-large-50"
+    ],
+    "XLM-R": [
+      "hf",
+      "FacebookAI/xlm-roberta-base"
+    ],
+    "BLOOM": [
+      "hf",
+      "bigscience/bloom-560m"
+    ],
+    "Qwen2.5": [
+      "hf",
+      "Qwen/Qwen2.5-0.5B"
+    ],
+    "ByT5 (bytes)": [
+      "hf",
+      "google/byt5-small"
+    ],
+    "IndicBART": [
+      "hf",
+      "ai4bharat/IndicBART"
+    ]
+  }
+}

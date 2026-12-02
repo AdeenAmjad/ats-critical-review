@@ -12,3 +12,13 @@ id,study,bibkey,year,language,resource_level,family,R1,R2,RL,rouge_numeric,rouge
 11,Hajek and Horak,hajek2024czegpt,2024,Czech,Medium-High,PLM,1,1,1,1,0-100,0,0,0,ROUGE_RAW-1/2/L
 12,Maylawati et al.,maylawati2024indonesian,2024,Indonesian,Medium,ML/DL,0,0,0,0,n/a,0,0,0,ROUGE named plus readability indices
 13,Yadav et al.,yadav2024graph,2024,English,High,Graph,0,0,0,0,n/a,0,0,0,Relative improvements over PageRank only (corrected)
+14,Dhakal and Baral,dhakal2025nepali,2025,Nepali,Low,PLM,1,1,1,1,0-1,0,0,1,ROUGE-1/2/L F1 0.359/0.200/0.349; 62-rater preference survey
+15,Khadka and Khatri,khadka2026nepsum,2026,Nepali,Low,PLM,1,1,1,1,0-100,1,0,0,ROUGE-1/2/L 41.19/23.20/39.77; BERTScore 81.33 (mBERT); informal manual inspection only
+16,Nazir et al.,nazir2026urdu,2026,Urdu,Medium-Low,ML/DL,1,0,0,1,0-1,0,0,0,ROUGE-1 F 0.68 (unsupervised); ROUGE-2 named but no value in text
+17,Mahfuz et al.,mahfuz2025bengali,2025,Bengali,Medium-Low,LLM,0,1,0,1,unstated,0,0,0,ROUGE-2 only (best 13.7); multilingual ROUGE implementation named
+18,Roy et al.,roy2026bengali,2026,Bengali,Medium-Low,PLM,1,1,1,1,0-1,1,0,1,ROUGE-1/2/L 0.21/0.09/0.20 on XL-Sum; BERTScore; 28-rater human evaluation incl. factual consistency
+19,Yadla,yadla2026translation,2026,Swahili/Hausa/Afrikaans,Low,PLM,1,1,1,1,0-100,1,1,0,ROUGE-1/2/L e.g. Hausa 20.6/3.3/14.5; NLTK tokenization; mBERTScore and BARTScore for Hausa only
+20,Deshmukh et al.,deshmukh2024mahasum,2024,Marathi,Low,PLM,1,1,1,1,0-1,0,0,0,ROUGE-1/2/L F1 0.243/0.171/0.239
+21,Azhar et al.,azhar2025urdu,2025,Urdu,Medium-Low,PLM,1,1,1,1,0-1,0,0,0,ROUGE-1/2/L 0.50/0.33/0.42 (mT5 on Urdu Fake News)
+22,Shafiq et al.,shafiq2023urdu,2023,Urdu,Medium-Low,RNN/LSTM,1,1,1,1,0-100,0,0,0,ROUGE-1/2/L F 43/25/23; informal validation by language specialists only
+23,Masih et al.,masih2025legal,2025,Urdu,Medium-Low,PLM,1,1,1,1,0-1,0,0,1,ROUGE-1/2/L 0.789/0.596/0.781; two-lawyer evaluation (kappa 0.72)

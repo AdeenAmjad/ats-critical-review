@@ -25,6 +25,8 @@ def main(path):
         "All": rows,
         "Low-resource": [r for r in rows if r["resource_level"] in low],
         "Medium/High": [r for r in rows if r["resource_level"] not in low],
+        "Published 2018-2024": [r for r in rows if int(r["year"]) <= 2024],
+        "Published 2025-2026": [r for r in rows if int(r["year"]) >= 2025],
     }
 
     checks = [
@@ -50,15 +52,12 @@ def main(path):
     print("Families:", dict(fam))
 
     # Completeness score: number of the six checks satisfied (0-6)
-    by_level = defaultdict(list)
-    for r in rows:
-        s = sum(1 for _, fn in checks if fn(r))
-        by_level[r["resource_level"] in low].append(s)
-    for k, v in by_level.items():
-        lbl = "Low-resource" if k else "Medium/High"
-        print(f"Mean completeness score ({lbl}): {sum(v)/len(v):.2f} / 6")
-    allscores = [s for v in by_level.values() for s in v]
-    print(f"Mean completeness score (All): {sum(allscores)/len(allscores):.2f} / 6")
+    for g, rs in groups.items():
+        sc = [sum(1 for _, fn in checks if fn(r)) for r in rs]
+        print(f"Mean completeness score ({g}): {sum(sc)/len(sc):.2f} / 6")
+    for g, rs in groups.items():
+        sc = Counter(r["rouge_scale"] for r in rs if b(r, "rouge_numeric"))
+        print(f"Scales ({g}): 0-1={sc.get('0-1',0)}, 0-100={sc.get('0-100',0)}, unstated={sc.get('unstated',0)}")
 
 
 if __name__ == "__main__":
