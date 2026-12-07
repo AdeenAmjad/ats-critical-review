@@ -16,6 +16,8 @@ authors:
     given-names: Yulin
   - family-names: Ali
     given-names: Salman
+  - family-names: Dewi
+    given-names: Deshinta Arrova
 date-released: 2026-12-02
 repository-code: "https://github.com/AdeenAmjad/ats-critical-review"
 preferred-citation:
@@ -34,6 +36,8 @@ preferred-citation:
       given-names: Yulin
     - family-names: Ali
       given-names: Salman
+    - family-names: Dewi
+      given-names: Deshinta Arrova
   journal: "Natural Language Processing Journal"
   year: 2026
   notes: "Under review"
