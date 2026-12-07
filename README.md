@@ -12,7 +12,7 @@ It lets readers and reviewers check every claim in the review against its source
 
 | Path | What it is |
 |---|---|
-| `evidence_base.csv` | All 208 works cited in the review, one row each: category, year, title, authors, venue, DOI or URL, a Google Scholar title search, and the paper sections that cite it. |
+| `evidence_base.csv` | All 207 works cited in the review, one row each: category, year, title, authors, venue, DOI or URL, a Google Scholar title search, and the paper sections that cite it. |
 | `evidence_audit.csv` | Evidence-quality coding of the 23 primary studies whose reported results were checked against the full text of the original papers (Section 5.3.5 and Appendix A). |
 | `audit_analysis.py` | Reproduces every number in the audit table and figure (Table 12, Fig. 4). |
 | `prisma_pipeline.py` | Optional tool for merging, de-duplicating and counting database exports, for anyone who re-runs the search. |
@@ -36,8 +36,8 @@ It lets readers and reviewers check every claim in the review against its source
 | Model architectures and background | 22 |
 | Explainability | 17 |
 | Tokenization and scripts | 15 |
-| Context, policy and guidelines | 7 |
-| **Total** | **208** |
+| Context, policy and guidelines | 6 |
+| **Total** | **207** |
 
 Of these, 55 were published in 2025–2026, including 26 research works from 2026 (listed in Appendix B of the paper).
 
