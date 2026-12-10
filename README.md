@@ -2,7 +2,7 @@
 
 This repository holds the supporting material for:
 
-> M. Azhar, A. Amjad, S. U. Khan, M. Nawaz, Y. He, S. Ali, D. A. Dewi.
+> M. Azhar, A. Amjad, B. Hussain, M. Sadiq, G. Farid, S. Ali, D. A. Dewi.
 > *Beyond English, Beyond ROUGE: A Critical Review of Trustworthy Automatic Text Summarization for Low-Resource and Multilingual Languages.*
 > Submitted to the *Natural Language Processing Journal* (Elsevier), 2026.
 
